@@ -5,8 +5,8 @@ require("nvchad.configs.lspconfig").defaults()
 -- NOTE: In modern lspconfig, TypeScript is `ts_ls` (rename from tsserver).
 -- If you're on an older lspconfig, switch "ts_ls" -> "tsserver".
 local servers = {
-  "ts_ls",        -- TypeScript / TSX / React
-  "eslint",       -- ESlint LSP (optional if you just use eslint_d linting)
+  "ts_ls",  -- TypeScript / TSX / React
+  "eslint", -- ESlint LSP (optional if you just use eslint_d linting)
   "html",
   "cssls",
   "jsonls",
@@ -25,8 +25,8 @@ vim.lsp.config("ts_ls", {
   },
   -- Useful filetypes for TS/React/React Native:
   filetypes = {
-    "typescript","typescriptreact","typescript.tsx",
-    "javascript","javascriptreact","javascript.jsx"
+    "typescript", "typescriptreact", "typescript.tsx",
+    "javascript", "javascriptreact", "javascript.jsx"
   },
 })
 

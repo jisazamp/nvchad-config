@@ -24,6 +24,7 @@ return {
     jsonc = { "prettierd" },
     html = { "prettierd" },
     css = { "prettierd" },
+    dart = { "dart_format" },
     ["*"] = {},
   },
 
